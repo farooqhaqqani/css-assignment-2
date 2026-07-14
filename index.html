@@ -1,0 +1,797 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+   <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Card Layout - Assignment 02</title>
+    <style>
+        /* Reset & Base Styles */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            background-color: #f5f5f7;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            padding: 20px;
+        }
+
+        /* Container Layout */
+        .card-container {
+            display: flex;
+            gap: 24px;
+            max-width: 1100px;
+            width: 100%;
+            justify-content: center;
+            flex-wrap: wrap; /* Makes it responsive on smaller screens */
+        }
+
+        /* Card Styling */
+        .card {
+            background-color: #ffffff;
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+            width: 320px;
+            display: flex;
+            flex-direction: column;
+            transition: transform 0.2s ease, box-shadow 0.2s ease;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 15px 35px rgba(0, 0, 0, 0.12);
+        }
+
+        /* Card Image */
+        .card-image {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+        }
+
+        /* Card Content */
+        .card-content {
+            padding: 24px;
+            display: flex;
+            flex-direction: column;
+            flex-grow: 1;
+        }
+
+        .card-title {
+            font-size: 1.5rem;
+            color: #333333;
+            margin-bottom: 12px;
+            font-weight: 600;
+        }
+
+        .card-text {
+            font-size: 0.95rem;
+            color: #666666;
+            line-height: 1.5;
+            margin-bottom: 24px;
+            flex-grow: 1;
+        }
+
+        .card-text strong {
+            color: #111111;
+            font-weight: 700;
+        }
+
+        /* Button Styling */
+        .card-btn {
+            display: block;
+            width: 100%;
+            padding: 12px;
+            background-color: #e8ecfb;
+            color: #4f46e5;
+            text-align: center;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 0.95rem;
+            border-radius: 6px;
+            transition: background-color 0.2s ease, color 0.2s ease;
+        }
+
+        .card-btn:hover {
+            background-color: #4f46e5;
+            color: #ffffff;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="card-container">
+        
+        <!-- Card 1: A Starry Night -->
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1506318137071-a8e063b4bec0?auto=format&fit=crop&w=600&q=80" alt="Starry Night" class="card-image">
+            <div class="card-content">
+                <h3 class="card-title">A starry night</h3>
+                <p class="card-text">
+                    Look up at the night sky, and find yourself <strong>immersed</strong> in the amazing mountain range of Aspen.
+                </p>
+                <a href="#" class="card-btn">Explore &rarr;</a>
+            </div>
+        </div>
+
+        <!-- Card 2: Misty Mornings -->
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=600&q=80" alt="Misty Morning" class="card-image">
+            <div class="card-content">
+                <h3 class="card-title">Misty mornings</h3>
+                <p class="card-text">
+                    Capture the stunning essence of the early morning sunrise in the Californian wilderness.
+                </p>
+                <a href="#" class="card-btn">Explore &rarr;</a>
+            </div>
+        </div>
+
+        <!-- Card 3: Utah Sunsets -->
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1469854523086-cc02fe5d8800?auto=format&fit=crop&w=600&q=80" alt="Utah Sunset" class="card-image">
+            <div class="card-content">
+                <h3 class="card-title">Utah sunsets</h3>
+                <p class="card-text">
+                    Sunsets over the <strong>stunning</strong> Utah Canyonlands, is truly something much more than incredible.
+                </p>
+                <a href="#" class="card-btn">Explore &rarr;</a>
+            </div>
+        </div>
+
+    </div>
+
+</body>
+</html> 
+</body>
+</html>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<br>
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Lago di Braies Card</title>
+  <style>
+    /* Reset & Base Styles */
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background-color: #eef2f7;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
+      padding: 20px;
+    }
+
+    /* Card Container */
+    .card {
+      background-color: #ffffff;
+      border-radius: 16px;
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+      width: 100%;
+      max-width: 350px;
+      padding: 16px;
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+    }
+
+    .card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 15px 35px rgba(0, 0, 0, 0.12);
+    }
+
+    /* Card Image */
+    .card-image-wrapper {
+      width: 100%;
+      height: 220px;
+      overflow: hidden;
+      border-radius: 12px;
+    }
+
+    .card-image {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    /* Card Content */
+    .card-content {
+      padding: 16px 8px 8px 8px;
+    }
+
+    /* Tags */
+    .tags {
+      display: flex;
+      gap: 12px;
+      margin-bottom: 12px;
+    }
+
+    .tag {
+      font-size: 0.75rem;
+      color: #8fa0b3;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+    }
+
+    /* Title */
+    .card-title {
+      font-size: 1.4rem;
+      color: #1e293b;
+      font-weight: 700;
+      margin-bottom: 10px;
+    }
+
+    /* Description */
+    .card-description {
+      font-size: 0.875rem;
+      color: #64748b;
+      line-height: 1.5;
+      margin-bottom: 20px;
+    }
+
+    /* Button Action Wrapper */
+    .card-action {
+      display: flex;
+      justify-content: center;
+    }
+
+    /* Read More Button */
+    .btn-read-more {
+      background-color: #3b82f6;
+      color: #ffffff;
+      border: none;
+      padding: 8px 24px;
+      font-size: 0.8rem;
+      font-weight: 600;
+      border-radius: 20px;
+      cursor: pointer;
+      text-decoration: none;
+      transition: background-color 0.2s ease;
+    }
+
+    .btn-read-more:hover {
+      background-color: #2563eb;
+    }
+  </style>
+</head>
+<body>
+    <br>
+
+  <div class="card">
+    <div class="card-image-wrapper">
+      <!-- High-quality Lago di Braies photo from Unsplash -->
+      <img src="https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=600&q=80" alt="Lago di Braies" class="card-image">
+    </div>
+    <div class="card-content">
+      <div class="tags">
+        <span class="tag">Nature</span>
+        <span class="tag">Lake</span>
+      </div>
+      <h2 class="card-title">Lago di Braies</h2>
+      <p class="card-description">
+        Lorem ipsum dolor sit amet, consectetur adipiscing elit. Consectetur sodales morbi dignissim sed diam pharetra vitae ipsum odio.
+      </p>
+      <div class="card-action">
+        <button class="btn-read-more">Read More</button>
+      </div>
+    </div>
+  </div>
+
+</body>
+</html>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>How to create a "card" with CSS</title>
+  <style>
+    /* Reset & Base Styles */
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #00E676; /* Vibrant green background matching the screenshot */
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      min-height: 100vh;
+      padding: 40px 20px;
+    }
+
+    /* Page Header */
+    h1.page-title {
+      color: #ffffff;
+      font-size: 2rem;
+      margin-bottom: 30px;
+      font-weight: bold;
+      text-align: center;
+    }
+
+    /* Cards Container Wrapper */
+    .cards-container {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 20px;
+      width: 100%;
+      max-width: 1050px;
+    }
+
+    /* Individual Card Styles */
+    .card {
+      background-color: #ffffff;
+      border-radius: 8px;
+      overflow: hidden;
+      width: 320px;
+      display: flex;
+      flex-direction: column;
+      box-shadow: 0 4px 15px rgba(0, 0, 0, 0.15);
+    }
+
+    /* Card Image styling */
+    .card-image {
+      width: 100%;
+      height: 200px;
+      object-fit: cover;
+      display: block;
+    }
+
+    /* Card Content */
+    .card-content {
+      padding: 24px;
+      display: flex;
+      flex-direction: column;
+      flex-grow: 1;
+      text-align: center;
+    }
+
+    /* Card Title */
+    .card-title {
+      font-size: 1.4rem;
+      color: #000000;
+      font-weight: bold;
+      margin-bottom: 15px;
+    }
+
+    /* Description (Green text as shown in assignment) */
+    .card-description {
+      font-size: 0.85rem;
+      color: #2ECC71;
+      line-height: 1.5;
+      margin-bottom: 20px;
+      text-align: left;
+    }
+
+    /* List of details (Blue text as shown in assignment) */
+    .card-list {
+      list-style: none;
+      padding: 0;
+      margin-bottom: 30px;
+      text-align: left;
+    }
+
+    .card-list li {
+      font-size: 0.9rem;
+      color: #1E88E5;
+      margin-bottom: 8px;
+      font-weight: 500;
+    }
+
+    /* Action Button */
+    .card-btn {
+      background-color: #007BFF;
+      color: #ffffff;
+      border: none;
+      border-radius: 4px;
+      padding: 12px;
+      font-size: 0.85rem;
+      font-weight: bold;
+      cursor: pointer;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      width: 100%;
+      margin-top: auto; /* Pushes button to bottom if descriptions vary in length */
+      transition: background-color 0.2s ease;
+    }
+
+    .card-btn:hover {
+      background-color: #0056b3;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Main Assignment Title -->
+  <h1 class="page-title">How to create a "card" with CSS</h1>
+
+  <!-- Cards Grid -->
+  <div class="cards-container">
+
+    <!-- Card 1: DevOps -->
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1618401471353-b98aedd07871?auto=format&fit=crop&w=400&q=80" alt="DevOps Roadmap" class="card-image">
+      <div class="card-content">
+        <h2 class="card-title">DevOps Card</h2>
+        <p class="card-description">
+          DevOps is a collection of two words, "Development" and "Operations," representing a cultural approach that emphasizes collaboration between development and operations teams to streamline the entire software delivery lifecycle.
+        </p>
+        <ul class="card-list">
+          <li>Continuous Integration (CI)</li>
+          <li>Continuous Deployment (CD)</li>
+          <li>Infrastructure as Code (IaC)</li>
+        </ul>
+        <button class="card-btn">Read More...</button>
+      </div>
+    </div>
+
+    <!-- Card 2: Full Stack -->
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1607799279861-4dd421887fb3?auto=format&fit=crop&w=400&q=80" alt="Full Stack Developer" class="card-image">
+      <div class="card-content">
+        <h2 class="card-title">Full Stack Developer Roadmap</h2>
+        <p class="card-description">
+          A comprehensive roadmap for becoming a full stack developer, covering various technologies and skills required in both front-end and back-end development.
+        </p>
+        <ul class="card-list">
+          <li>HTML/CSS</li>
+          <li>JavaScript</li>
+          <li>Node.js</li>
+        </ul>
+        <button class="card-btn">Read More...</button>
+      </div>
+    </div>
+
+    <!-- Card 3: Web Dev Trends -->
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1517694712202-14dd9538aa97?auto=format&fit=crop&w=400&q=80" alt="Web Development Trends" class="card-image">
+      <div class="card-content">
+        <h2 class="card-title">Web Development Trends</h2>
+        <p class="card-description">
+          Explore the latest trends in web development, including advancements in technologies, frameworks, and best practices shaping the future of web development.
+        </p>
+        <ul class="card-list">
+          <li>Progressive Web Apps (PWAs)</li>
+          <li>Serverless Architecture</li>
+          <li>Single Page Applications (SPAs)</li>
+        </ul>
+        <button class="card-btn">Read More...</button>
+      </div>
+    </div>
+
+  </div>
+
+</body>
+</html>
+
+
+
+
+
+
+
+
+<br>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Assignment 02 - Card Layout</title>
+  <style>
+    /* Reset & Base Styles */
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background-color: #121824; /* Dark sleek background as shown in the preview */
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
+      padding: 20px;
+    }
+
+    /* Grid Layout Container */
+    .cards-container {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 24px;
+      max-width: 1100px;
+      width: 100%;
+    }
+
+    /* Individual Card Style */
+    .card {
+      border-radius: 20px;
+      width: 320px;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      padding: 14px; /* Internal spacing between card border and content */
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    .card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 15px 35px rgba(0, 0, 0, 0.4);
+    }
+
+    /* Specific Card Themes */
+    .card-light-blue {
+      background-color: #E0F7FA; /* Soft light cyan/blue */
+    }
+
+    .card-white {
+      background-color: #FFFFFF; /* Pure white middle card */
+    }
+
+    /* Image Wrapper & Styling */
+    .card-image-wrapper {
+      width: 100%;
+      height: 200px;
+      border-radius: 14px; /* Rounded corners inside the card frame */
+      overflow: hidden;
+    }
+
+    .card-image {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    /* Card Text Content Area */
+    .card-content {
+      padding: 20px 10px 10px 10px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+      flex-grow: 1;
+    }
+
+    /* Header styling with distinct colors */
+    .card-title {
+      font-size: 1.15rem;
+      font-weight: 700;
+      margin-bottom: 12px;
+    }
+
+    .title-dark-green {
+      color: #004D40; /* Dark teal/green for the outer cards */
+    }
+
+    .title-maroon {
+      color: #880E4F; /* Dark pink/maroon for the middle card */
+    }
+
+    /* Description Paragraph */
+    .card-description {
+      font-size: 0.8rem;
+      line-height: 1.6;
+      color: #555555;
+      margin-bottom: 20px;
+      max-width: 250px;
+    }
+
+    /* Button Layout & Styling */
+    .card-action {
+      margin-top: auto; /* Keeps buttons perfectly aligned horizontally */
+      width: 100%;
+    }
+
+    .btn-learn-more {
+      border: none;
+      color: #ffffff;
+      padding: 8px 32px;
+      font-size: 0.75rem;
+      font-weight: 600;
+      border-radius: 25px;
+      cursor: pointer;
+      display: inline-block;
+      transition: opacity 0.2s ease;
+    }
+
+    .btn-learn-more:hover {
+      opacity: 0.9;
+    }
+
+    /* Button Theme Colors */
+    .btn-black {
+      background-color: #111111;
+    }
+
+    .btn-pink {
+      background-color: #E91E63;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="cards-container">
+
+    <!-- Left Card (Light Blue) -->
+    <div class="card card-light-blue">
+      <div class="card-image-wrapper">
+        <img src="https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&w=500&q=80" alt="Mountain Lake" class="card-image">
+      </div>
+      <div class="card-content">
+        <h2 class="card-title title-dark-green">Heading Here</h2>
+        <p class="card-description">
+          Lorem ipsum dolor sit amet, consectetur adipiscing elit. Quisque sodales morbi dignissim sed diam pharetra vitae ipsum odio.
+        </p>
+        <div class="card-action">
+          <button class="btn-learn-more btn-black">Learn More</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Center Card (White Theme) -->
+    <div class="card card-white">
+      <div class="card-image-wrapper">
+        <img src="https://images.unsplash.com/photo-1448375240586-882707db888b?auto=format&fit=crop&w=500&q=80" alt="Autumn Forest" class="card-image">
+      </div>
+      <div class="card-content">
+        <h2 class="card-title title-maroon">Heading Here</h2>
+        <p class="card-description">
+          Lorem ipsum dolor sit amet, consectetur adipiscing elit. Quisque sodales morbi dignissim sed diam pharetra vitae ipsum odio.
+        </p>
+        <div class="card-action">
+          <button class="btn-learn-more btn-pink">Learn More</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Right Card (Light Blue) -->
+    <div class="card card-light-blue">
+      <div class="card-image-wrapper">
+        <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=500&q=80" alt="Green Valley" class="card-image">
+      </div>
+      <div class="card-content">
+        <h2 class="card-title title-dark-green">Heading Here</h2>
+        <p class="card-description">
+          Lorem ipsum dolor sit amet, consectetur adipiscing elit. Quisque sodales morbi dignissim sed diam pharetra vitae ipsum odio.
+        </p>
+        <div class="card-action">
+          <button class="btn-learn-more btn-black">Learn More</button>
+        </div>
+      </div>
+    </div>
+
+  </div>
+
+</body>
+</html>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
